@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+.vsconfig
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Unreal Engine - 编译与缓存（体积大、可重新生成）
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# 插件内的编译产物（不提交，拉取后本地编译即可）
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# 其他常见忽略
+*.VC.db
+*.VC.VC.opendb
+*.opensdf
+*.sdf
+*.ipch

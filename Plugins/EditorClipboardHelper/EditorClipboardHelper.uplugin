@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Editor Clipboard Helper",
+	"Description": "Exposes CopySelectedActorsToClipboard and PasteSelectedActorsFromClipboard to Blueprint so Editor Utility Widgets can use them.",
+	"Category": "Editor",
+	"CreatedBy": "",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "EditorClipboardHelper",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
